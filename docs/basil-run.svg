@@ -1,0 +1,232 @@
+<svg class="rich-terminal" viewBox="0 0 1238 1172.3999999999999" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    
+    
+
+    .terminal-1441838126-matrix {
+        font-family: Fira Code, monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .terminal-1441838126-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .terminal-1441838126-r1 { fill: #68a0b3 }
+.terminal-1441838126-r2 { fill: #c5c8c6 }
+.terminal-1441838126-r3 { fill: #c5c8c6;font-weight: bold }
+.terminal-1441838126-r4 { fill: #868887 }
+.terminal-1441838126-r5 { fill: #68a0b3;font-weight: bold }
+.terminal-1441838126-r6 { fill: #98a84b }
+.terminal-1441838126-r7 { fill: #cc555a }
+.terminal-1441838126-r8 { fill: #d0b344 }
+.terminal-1441838126-r9 { fill: #ff8700;font-weight: bold }
+    </style>
+
+    <defs>
+    <clipPath id="terminal-1441838126-clip-terminal">
+      <rect x="0" y="0" width="1219.0" height="1121.3999999999999" />
+    </clipPath>
+    <clipPath id="terminal-1441838126-line-0">
+    <rect x="0" y="1.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-1">
+    <rect x="0" y="25.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-2">
+    <rect x="0" y="50.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-3">
+    <rect x="0" y="74.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-4">
+    <rect x="0" y="99.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-5">
+    <rect x="0" y="123.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-6">
+    <rect x="0" y="147.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-7">
+    <rect x="0" y="172.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-8">
+    <rect x="0" y="196.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-9">
+    <rect x="0" y="221.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-10">
+    <rect x="0" y="245.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-11">
+    <rect x="0" y="269.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-12">
+    <rect x="0" y="294.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-13">
+    <rect x="0" y="318.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-14">
+    <rect x="0" y="343.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-15">
+    <rect x="0" y="367.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-16">
+    <rect x="0" y="391.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-17">
+    <rect x="0" y="416.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-18">
+    <rect x="0" y="440.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-19">
+    <rect x="0" y="465.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-20">
+    <rect x="0" y="489.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-21">
+    <rect x="0" y="513.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-22">
+    <rect x="0" y="538.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-23">
+    <rect x="0" y="562.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-24">
+    <rect x="0" y="587.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-25">
+    <rect x="0" y="611.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-26">
+    <rect x="0" y="635.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-27">
+    <rect x="0" y="660.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-28">
+    <rect x="0" y="684.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-29">
+    <rect x="0" y="709.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-30">
+    <rect x="0" y="733.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-31">
+    <rect x="0" y="757.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-32">
+    <rect x="0" y="782.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-33">
+    <rect x="0" y="806.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-34">
+    <rect x="0" y="831.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-35">
+    <rect x="0" y="855.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-36">
+    <rect x="0" y="879.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-37">
+    <rect x="0" y="904.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-38">
+    <rect x="0" y="928.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-39">
+    <rect x="0" y="953.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-40">
+    <rect x="0" y="977.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-41">
+    <rect x="0" y="1001.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-42">
+    <rect x="0" y="1026.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-43">
+    <rect x="0" y="1050.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-1441838126-line-44">
+    <rect x="0" y="1075.1" width="1220" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#292929" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1236" height="1170.4" rx="8"/><text class="terminal-1441838126-title" fill="#c5c8c6" text-anchor="middle" x="618" y="27">research</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#terminal-1441838126-clip-terminal)">
+    
+    <g class="terminal-1441838126-matrix">
+    <text class="terminal-1441838126-r1" x="0" y="20" textLength="24.4" clip-path="url(#terminal-1441838126-line-0)">┌─</text><text class="terminal-1441838126-r1" x="24.4" y="20" textLength="122" clip-path="url(#terminal-1441838126-line-0)">&#160;research&#160;</text><text class="terminal-1441838126-r1" x="146.4" y="20" textLength="1049.2" clip-path="url(#terminal-1441838126-line-0)">──────────────────────────────────────────────────────────────────────────────────────</text><text class="terminal-1441838126-r1" x="1195.6" y="20" textLength="24.4" clip-path="url(#terminal-1441838126-line-0)">─┐</text><text class="terminal-1441838126-r2" x="1220" y="20" textLength="12.2" clip-path="url(#terminal-1441838126-line-0)">
+</text><text class="terminal-1441838126-r1" x="0" y="44.4" textLength="12.2" clip-path="url(#terminal-1441838126-line-1)">│</text><text class="terminal-1441838126-r3" x="24.4" y="44.4" textLength="414.8" clip-path="url(#terminal-1441838126-line-1)">How&#160;do&#160;I&#160;keep&#160;a&#160;basil&#160;plant&#160;alive?</text><text class="terminal-1441838126-r1" x="1207.8" y="44.4" textLength="12.2" clip-path="url(#terminal-1441838126-line-1)">│</text><text class="terminal-1441838126-r2" x="1220" y="44.4" textLength="12.2" clip-path="url(#terminal-1441838126-line-1)">
+</text><text class="terminal-1441838126-r1" x="0" y="68.8" textLength="12.2" clip-path="url(#terminal-1441838126-line-2)">│</text><text class="terminal-1441838126-r4" x="24.4" y="68.8" textLength="549" clip-path="url(#terminal-1441838126-line-2)">llama3.1:8b&#160;on&#160;this&#160;computer,&#160;up&#160;to&#160;15&#160;rounds</text><text class="terminal-1441838126-r1" x="1207.8" y="68.8" textLength="12.2" clip-path="url(#terminal-1441838126-line-2)">│</text><text class="terminal-1441838126-r2" x="1220" y="68.8" textLength="12.2" clip-path="url(#terminal-1441838126-line-2)">
+</text><text class="terminal-1441838126-r1" x="0" y="93.2" textLength="1220" clip-path="url(#terminal-1441838126-line-3)">└──────────────────────────────────────────────────────────────────────────────────────────────────┘</text><text class="terminal-1441838126-r2" x="1220" y="93.2" textLength="12.2" clip-path="url(#terminal-1441838126-line-3)">
+</text><text class="terminal-1441838126-r4" x="0" y="117.6" textLength="73.2" clip-path="url(#terminal-1441838126-line-4)">1/15&#160;&#160;</text><text class="terminal-1441838126-r5" x="85.4" y="117.6" textLength="195.2" clip-path="url(#terminal-1441838126-line-4)">web_search&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-1441838126-r2" x="292.8" y="117.6" textLength="817.4" clip-path="url(#terminal-1441838126-line-4)">basil&#160;plant&#160;care&#160;tips&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-1441838126-r1" x="1122.4" y="117.6" textLength="97.6" clip-path="url(#terminal-1441838126-line-4)">●○○○&#160;1/4</text><text class="terminal-1441838126-r2" x="1220" y="117.6" textLength="12.2" clip-path="url(#terminal-1441838126-line-4)">
+</text><text class="terminal-1441838126-r6" x="292.8" y="142" textLength="744.2" clip-path="url(#terminal-1441838126-line-5)">7&#160;results,&#160;first:&#160;How&#160;to&#160;Grow&#160;and&#160;Care&#160;for&#160;Basil&#160;-&#160;The&#160;Spruce</text><text class="terminal-1441838126-r2" x="1220" y="142" textLength="12.2" clip-path="url(#terminal-1441838126-line-5)">
+</text><text class="terminal-1441838126-r4" x="0" y="166.4" textLength="73.2" clip-path="url(#terminal-1441838126-line-6)">2/15&#160;&#160;</text><text class="terminal-1441838126-r5" x="85.4" y="166.4" textLength="195.2" clip-path="url(#terminal-1441838126-line-6)">read_full_page&#160;&#160;</text><text class="terminal-1441838126-r2" x="292.8" y="166.4" textLength="817.4" clip-path="url(#terminal-1441838126-line-6)">wikihow.com/Care-for-a-Basil-Plant&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-1441838126-r1" x="1122.4" y="166.4" textLength="97.6" clip-path="url(#terminal-1441838126-line-6)">●●○○&#160;2/4</text><text class="terminal-1441838126-r2" x="1220" y="166.4" textLength="12.2" clip-path="url(#terminal-1441838126-line-6)">
+</text><text class="terminal-1441838126-r6" x="292.8" y="190.8" textLength="805.2" clip-path="url(#terminal-1441838126-line-7)">opened&#160;as&#160;[1]&#160;4&#160;Ways&#160;to&#160;Care&#160;for&#160;a&#160;Basil&#160;Plant&#160;(12,914&#160;characters)</text><text class="terminal-1441838126-r2" x="1220" y="190.8" textLength="12.2" clip-path="url(#terminal-1441838126-line-7)">
+</text><text class="terminal-1441838126-r4" x="0" y="215.2" textLength="73.2" clip-path="url(#terminal-1441838126-line-8)">3/15&#160;&#160;</text><text class="terminal-1441838126-r5" x="85.4" y="215.2" textLength="195.2" clip-path="url(#terminal-1441838126-line-8)">search_reddit&#160;&#160;&#160;</text><text class="terminal-1441838126-r2" x="292.8" y="215.2" textLength="817.4" clip-path="url(#terminal-1441838126-line-8)">basil&#160;plant&#160;care&#160;experiences&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-1441838126-r1" x="1122.4" y="215.2" textLength="97.6" clip-path="url(#terminal-1441838126-line-8)">●●●○&#160;3/4</text><text class="terminal-1441838126-r2" x="1220" y="215.2" textLength="12.2" clip-path="url(#terminal-1441838126-line-8)">
+</text><text class="terminal-1441838126-r6" x="292.8" y="239.6" textLength="866.2" clip-path="url(#terminal-1441838126-line-9)">7&#160;results,&#160;first:&#160;Your&#160;experiences&#160;advices&#160;about&#160;basil&#160;:&#160;r/gardening&#160;-&#160;</text><text class="terminal-1441838126-r2" x="1220" y="239.6" textLength="12.2" clip-path="url(#terminal-1441838126-line-9)">
+</text><text class="terminal-1441838126-r6" x="292.8" y="264" textLength="73.2" clip-path="url(#terminal-1441838126-line-10)">Reddit</text><text class="terminal-1441838126-r2" x="1220" y="264" textLength="12.2" clip-path="url(#terminal-1441838126-line-10)">
+</text><text class="terminal-1441838126-r4" x="0" y="288.4" textLength="73.2" clip-path="url(#terminal-1441838126-line-11)">4/15&#160;&#160;</text><text class="terminal-1441838126-r5" x="85.4" y="288.4" textLength="195.2" clip-path="url(#terminal-1441838126-line-11)">read_full_page&#160;&#160;</text><text class="terminal-1441838126-r2" x="292.8" y="288.4" textLength="817.4" clip-path="url(#terminal-1441838126-line-11)">marthastewart.com/8077660/basil-plant-guide&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-1441838126-r1" x="1122.4" y="288.4" textLength="97.6" clip-path="url(#terminal-1441838126-line-11)">●●●○&#160;3/4</text><text class="terminal-1441838126-r2" x="1220" y="288.4" textLength="12.2" clip-path="url(#terminal-1441838126-line-11)">
+</text><text class="terminal-1441838126-r7" x="292.8" y="312.8" textLength="488" clip-path="url(#terminal-1441838126-line-12)">Failed:&#160;the&#160;site&#160;answered&#160;with&#160;error&#160;460</text><text class="terminal-1441838126-r2" x="1220" y="312.8" textLength="12.2" clip-path="url(#terminal-1441838126-line-12)">
+</text><text class="terminal-1441838126-r4" x="0" y="337.2" textLength="73.2" clip-path="url(#terminal-1441838126-line-13)">5/15&#160;&#160;</text><text class="terminal-1441838126-r5" x="85.4" y="337.2" textLength="195.2" clip-path="url(#terminal-1441838126-line-13)">search_reddit&#160;&#160;&#160;</text><text class="terminal-1441838126-r2" x="292.8" y="337.2" textLength="817.4" clip-path="url(#terminal-1441838126-line-13)">basil&#160;plant&#160;care&#160;tips&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-1441838126-r1" x="1122.4" y="337.2" textLength="97.6" clip-path="url(#terminal-1441838126-line-13)">●●●●&#160;4/4</text><text class="terminal-1441838126-r2" x="1220" y="337.2" textLength="12.2" clip-path="url(#terminal-1441838126-line-13)">
+</text><text class="terminal-1441838126-r6" x="292.8" y="361.6" textLength="890.6" clip-path="url(#terminal-1441838126-line-14)">7&#160;results,&#160;first:&#160;Any&#160;tips&#160;on&#160;how&#160;to&#160;take&#160;care&#160;of&#160;a&#160;basil&#160;plant&#160;inside&#160;a&#160;</text><text class="terminal-1441838126-r2" x="1220" y="361.6" textLength="12.2" clip-path="url(#terminal-1441838126-line-14)">
+</text><text class="terminal-1441838126-r6" x="292.8" y="386" textLength="73.2" clip-path="url(#terminal-1441838126-line-15)">condo?</text><text class="terminal-1441838126-r2" x="1220" y="386" textLength="12.2" clip-path="url(#terminal-1441838126-line-15)">
+</text><text class="terminal-1441838126-r4" x="0" y="410.4" textLength="73.2" clip-path="url(#terminal-1441838126-line-16)">6/15&#160;&#160;</text><text class="terminal-1441838126-r5" x="85.4" y="410.4" textLength="195.2" clip-path="url(#terminal-1441838126-line-16)">read_full_page&#160;&#160;</text><text class="terminal-1441838126-r2" x="292.8" y="410.4" textLength="817.4" clip-path="url(#terminal-1441838126-line-16)">evergreenseeds.com/how-to-care-for-basil-plant-outdoors/&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-1441838126-r1" x="1122.4" y="410.4" textLength="97.6" clip-path="url(#terminal-1441838126-line-16)">●●●●&#160;4/4</text><text class="terminal-1441838126-r2" x="1220" y="410.4" textLength="12.2" clip-path="url(#terminal-1441838126-line-16)">
+</text><text class="terminal-1441838126-r7" x="292.8" y="434.8" textLength="488" clip-path="url(#terminal-1441838126-line-17)">Failed:&#160;the&#160;site&#160;answered&#160;with&#160;error&#160;403</text><text class="terminal-1441838126-r2" x="1220" y="434.8" textLength="12.2" clip-path="url(#terminal-1441838126-line-17)">
+</text><text class="terminal-1441838126-r4" x="0" y="459.2" textLength="73.2" clip-path="url(#terminal-1441838126-line-18)">7/15&#160;&#160;</text><text class="terminal-1441838126-r5" x="85.4" y="459.2" textLength="195.2" clip-path="url(#terminal-1441838126-line-18)">search_reddit&#160;&#160;&#160;</text><text class="terminal-1441838126-r2" x="292.8" y="459.2" textLength="817.4" clip-path="url(#terminal-1441838126-line-18)">basil&#160;plant&#160;care&#160;tips&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-1441838126-r1" x="1122.4" y="459.2" textLength="97.6" clip-path="url(#terminal-1441838126-line-18)">●●●●&#160;4/4</text><text class="terminal-1441838126-r2" x="1220" y="459.2" textLength="12.2" clip-path="url(#terminal-1441838126-line-18)">
+</text><text class="terminal-1441838126-r8" x="292.8" y="483.6" textLength="536.8" clip-path="url(#terminal-1441838126-line-19)">Repeat:&#160;already&#160;done,&#160;told&#160;to&#160;look&#160;elsewhere</text><text class="terminal-1441838126-r2" x="1220" y="483.6" textLength="12.2" clip-path="url(#terminal-1441838126-line-19)">
+</text><text class="terminal-1441838126-r4" x="0" y="508" textLength="73.2" clip-path="url(#terminal-1441838126-line-20)">8/15&#160;&#160;</text><text class="terminal-1441838126-r5" x="85.4" y="508" textLength="195.2" clip-path="url(#terminal-1441838126-line-20)">read_full_page&#160;&#160;</text><text class="terminal-1441838126-r2" x="292.8" y="508" textLength="817.4" clip-path="url(#terminal-1441838126-line-20)">wikihow.com/Care-for-a-Basil-Plant&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-1441838126-r1" x="1122.4" y="508" textLength="97.6" clip-path="url(#terminal-1441838126-line-20)">●●●●&#160;4/4</text><text class="terminal-1441838126-r2" x="1220" y="508" textLength="12.2" clip-path="url(#terminal-1441838126-line-20)">
+</text><text class="terminal-1441838126-r8" x="292.8" y="532.4" textLength="536.8" clip-path="url(#terminal-1441838126-line-21)">Repeat:&#160;already&#160;done,&#160;told&#160;to&#160;look&#160;elsewhere</text><text class="terminal-1441838126-r2" x="1220" y="532.4" textLength="12.2" clip-path="url(#terminal-1441838126-line-21)">
+</text><text class="terminal-1441838126-r4" x="0" y="556.8" textLength="73.2" clip-path="url(#terminal-1441838126-line-22)">9/15&#160;&#160;</text><text class="terminal-1441838126-r5" x="85.4" y="556.8" textLength="195.2" clip-path="url(#terminal-1441838126-line-22)">search_reddit&#160;&#160;&#160;</text><text class="terminal-1441838126-r2" x="292.8" y="556.8" textLength="817.4" clip-path="url(#terminal-1441838126-line-22)">basil&#160;plant&#160;care&#160;tips&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-1441838126-r1" x="1122.4" y="556.8" textLength="97.6" clip-path="url(#terminal-1441838126-line-22)">●●●●&#160;4/4</text><text class="terminal-1441838126-r2" x="1220" y="556.8" textLength="12.2" clip-path="url(#terminal-1441838126-line-22)">
+</text><text class="terminal-1441838126-r8" x="292.8" y="581.2" textLength="536.8" clip-path="url(#terminal-1441838126-line-23)">Repeat:&#160;already&#160;done,&#160;told&#160;to&#160;look&#160;elsewhere</text><text class="terminal-1441838126-r2" x="1220" y="581.2" textLength="12.2" clip-path="url(#terminal-1441838126-line-23)">
+</text><text class="terminal-1441838126-r4" x="0" y="605.6" textLength="73.2" clip-path="url(#terminal-1441838126-line-24)">10/15&#160;</text><text class="terminal-1441838126-r5" x="85.4" y="605.6" textLength="195.2" clip-path="url(#terminal-1441838126-line-24)">read_full_page&#160;&#160;</text><text class="terminal-1441838126-r2" x="292.8" y="605.6" textLength="817.4" clip-path="url(#terminal-1441838126-line-24)">thespruce.com/how-to-grow-basil-plants-1402624&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-1441838126-r1" x="1122.4" y="605.6" textLength="97.6" clip-path="url(#terminal-1441838126-line-24)">●●●●&#160;4/4</text><text class="terminal-1441838126-r2" x="1220" y="605.6" textLength="12.2" clip-path="url(#terminal-1441838126-line-24)">
+</text><text class="terminal-1441838126-r7" x="292.8" y="630" textLength="488" clip-path="url(#terminal-1441838126-line-25)">Failed:&#160;the&#160;site&#160;answered&#160;with&#160;error&#160;460</text><text class="terminal-1441838126-r2" x="1220" y="630" textLength="12.2" clip-path="url(#terminal-1441838126-line-25)">
+</text><text class="terminal-1441838126-r4" x="0" y="654.4" textLength="73.2" clip-path="url(#terminal-1441838126-line-26)">11/15&#160;</text><text class="terminal-1441838126-r5" x="85.4" y="654.4" textLength="195.2" clip-path="url(#terminal-1441838126-line-26)">answer&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-1441838126-r1" x="1122.4" y="654.4" textLength="97.6" clip-path="url(#terminal-1441838126-line-26)">●●●●&#160;4/4</text><text class="terminal-1441838126-r2" x="1220" y="654.4" textLength="12.2" clip-path="url(#terminal-1441838126-line-26)">
+</text><text class="terminal-1441838126-r9" x="292.8" y="678.8" textLength="585.6" clip-path="url(#terminal-1441838126-line-27)">Check&#160;failed:&#160;9&#160;of&#160;10&#160;sentences&#160;failed&#160;the&#160;check</text><text class="terminal-1441838126-r2" x="1220" y="678.8" textLength="12.2" clip-path="url(#terminal-1441838126-line-27)">
+</text><text class="terminal-1441838126-r4" x="0" y="703.2" textLength="73.2" clip-path="url(#terminal-1441838126-line-28)">12/15&#160;</text><text class="terminal-1441838126-r5" x="85.4" y="703.2" textLength="195.2" clip-path="url(#terminal-1441838126-line-28)">answer&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-1441838126-r1" x="1122.4" y="703.2" textLength="97.6" clip-path="url(#terminal-1441838126-line-28)">●●●●&#160;4/4</text><text class="terminal-1441838126-r2" x="1220" y="703.2" textLength="12.2" clip-path="url(#terminal-1441838126-line-28)">
+</text><text class="terminal-1441838126-r6" x="292.8" y="727.6" textLength="573.4" clip-path="url(#terminal-1441838126-line-29)">Checked:&#160;all&#160;7&#160;cited&#160;sentences&#160;passed&#160;the&#160;check</text><text class="terminal-1441838126-r2" x="1220" y="727.6" textLength="12.2" clip-path="url(#terminal-1441838126-line-29)">
+</text><text class="terminal-1441838126-r4" x="0" y="752" textLength="73.2" clip-path="url(#terminal-1441838126-line-30)">13/15&#160;</text><text class="terminal-1441838126-r5" x="85.4" y="752" textLength="195.2" clip-path="url(#terminal-1441838126-line-30)">compare&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-1441838126-r1" x="1122.4" y="752" textLength="97.6" clip-path="url(#terminal-1441838126-line-30)">●●●●&#160;4/4</text><text class="terminal-1441838126-r2" x="1220" y="752" textLength="12.2" clip-path="url(#terminal-1441838126-line-30)">
+</text><text class="terminal-1441838126-r6" x="292.8" y="776.4" textLength="658.8" clip-path="url(#terminal-1441838126-line-31)">Compared:&#160;possible&#160;disagreements:&#160;0&#160;(in&#160;7&#160;comparisons)</text><text class="terminal-1441838126-r2" x="1220" y="776.4" textLength="12.2" clip-path="url(#terminal-1441838126-line-31)">
+</text><text class="terminal-1441838126-r6" x="0" y="800.8" textLength="24.4" clip-path="url(#terminal-1441838126-line-32)">┌─</text><text class="terminal-1441838126-r6" x="24.4" y="800.8" textLength="97.6" clip-path="url(#terminal-1441838126-line-32)">&#160;Answer&#160;</text><text class="terminal-1441838126-r6" x="122" y="800.8" textLength="1073.6" clip-path="url(#terminal-1441838126-line-32)">────────────────────────────────────────────────────────────────────────────────────────</text><text class="terminal-1441838126-r6" x="1195.6" y="800.8" textLength="24.4" clip-path="url(#terminal-1441838126-line-32)">─┐</text><text class="terminal-1441838126-r2" x="1220" y="800.8" textLength="12.2" clip-path="url(#terminal-1441838126-line-32)">
+</text><text class="terminal-1441838126-r6" x="0" y="825.2" textLength="12.2" clip-path="url(#terminal-1441838126-line-33)">│</text><text class="terminal-1441838126-r2" x="24.4" y="825.2" textLength="1110.2" clip-path="url(#terminal-1441838126-line-33)">To&#160;keep&#160;a&#160;basil&#160;plant&#160;alive,&#160;maintain&#160;a&#160;distance&#160;of&#160;12–18&#160;in&#160;(30–46&#160;cm)&#160;between&#160;your&#160;basil&#160;</text><text class="terminal-1441838126-r6" x="1207.8" y="825.2" textLength="12.2" clip-path="url(#terminal-1441838126-line-33)">│</text><text class="terminal-1441838126-r2" x="1220" y="825.2" textLength="12.2" clip-path="url(#terminal-1441838126-line-33)">
+</text><text class="terminal-1441838126-r6" x="0" y="849.6" textLength="12.2" clip-path="url(#terminal-1441838126-line-34)">│</text><text class="terminal-1441838126-r2" x="24.4" y="849.6" textLength="1146.8" clip-path="url(#terminal-1441838126-line-34)">plants&#160;[1].&#160;Try&#160;to&#160;maintain&#160;the&#160;empty&#160;space&#160;between&#160;the&#160;plants&#160;to&#160;keep&#160;them&#160;healthy&#160;[1].&#160;Make&#160;</text><text class="terminal-1441838126-r6" x="1207.8" y="849.6" textLength="12.2" clip-path="url(#terminal-1441838126-line-34)">│</text><text class="terminal-1441838126-r2" x="1220" y="849.6" textLength="12.2" clip-path="url(#terminal-1441838126-line-34)">
+</text><text class="terminal-1441838126-r6" x="0" y="874" textLength="12.2" clip-path="url(#terminal-1441838126-line-35)">│</text><text class="terminal-1441838126-r2" x="24.4" y="874" textLength="1159" clip-path="url(#terminal-1441838126-line-35)">sure&#160;that&#160;your&#160;basil&#160;plant&#160;gets&#160;at&#160;least&#160;6-8&#160;hours&#160;of&#160;sunlight&#160;daily&#160;[1].&#160;Keep&#160;the&#160;soil&#160;around&#160;</text><text class="terminal-1441838126-r6" x="1207.8" y="874" textLength="12.2" clip-path="url(#terminal-1441838126-line-35)">│</text><text class="terminal-1441838126-r2" x="1220" y="874" textLength="12.2" clip-path="url(#terminal-1441838126-line-35)">
+</text><text class="terminal-1441838126-r6" x="0" y="898.4" textLength="12.2" clip-path="url(#terminal-1441838126-line-36)">│</text><text class="terminal-1441838126-r2" x="24.4" y="898.4" textLength="1159" clip-path="url(#terminal-1441838126-line-36)">your&#160;basil&#160;moist&#160;by&#160;watering&#160;it&#160;every&#160;1-2&#160;days&#160;[1].&#160;Water&#160;the&#160;plant&#160;at&#160;the&#160;beginning&#160;or&#160;end&#160;of&#160;</text><text class="terminal-1441838126-r6" x="1207.8" y="898.4" textLength="12.2" clip-path="url(#terminal-1441838126-line-36)">│</text><text class="terminal-1441838126-r2" x="1220" y="898.4" textLength="12.2" clip-path="url(#terminal-1441838126-line-36)">
+</text><text class="terminal-1441838126-r6" x="0" y="922.8" textLength="12.2" clip-path="url(#terminal-1441838126-line-37)">│</text><text class="terminal-1441838126-r2" x="24.4" y="922.8" textLength="1122.4" clip-path="url(#terminal-1441838126-line-37)">the&#160;day,&#160;and&#160;only&#160;if&#160;the&#160;soil&#160;seems&#160;to&#160;be&#160;drying&#160;out&#160;[1].&#160;Prune&#160;the&#160;top&#160;layer&#160;of&#160;leaves&#160;off&#160;</text><text class="terminal-1441838126-r6" x="1207.8" y="922.8" textLength="12.2" clip-path="url(#terminal-1441838126-line-37)">│</text><text class="terminal-1441838126-r2" x="1220" y="922.8" textLength="12.2" clip-path="url(#terminal-1441838126-line-37)">
+</text><text class="terminal-1441838126-r6" x="0" y="947.2" textLength="12.2" clip-path="url(#terminal-1441838126-line-38)">│</text><text class="terminal-1441838126-r2" x="24.4" y="947.2" textLength="1171.2" clip-path="url(#terminal-1441838126-line-38)">stems&#160;that&#160;are&#160;6–8&#160;in&#160;(15–20&#160;cm)&#160;tall&#160;[1].&#160;Use&#160;your&#160;fingers&#160;to&#160;regularly&#160;pluck&#160;the&#160;topmost&#160;layer</text><text class="terminal-1441838126-r6" x="1207.8" y="947.2" textLength="12.2" clip-path="url(#terminal-1441838126-line-38)">│</text><text class="terminal-1441838126-r2" x="1220" y="947.2" textLength="12.2" clip-path="url(#terminal-1441838126-line-38)">
+</text><text class="terminal-1441838126-r6" x="0" y="971.6" textLength="12.2" clip-path="url(#terminal-1441838126-line-39)">│</text><text class="terminal-1441838126-r2" x="24.4" y="971.6" textLength="402.6" clip-path="url(#terminal-1441838126-line-39)">of&#160;leaves&#160;on&#160;each&#160;basil&#160;stem&#160;[1].</text><text class="terminal-1441838126-r6" x="1207.8" y="971.6" textLength="12.2" clip-path="url(#terminal-1441838126-line-39)">│</text><text class="terminal-1441838126-r2" x="1220" y="971.6" textLength="12.2" clip-path="url(#terminal-1441838126-line-39)">
+</text><text class="terminal-1441838126-r6" x="0" y="996" textLength="12.2" clip-path="url(#terminal-1441838126-line-40)">│</text><text class="terminal-1441838126-r6" x="1207.8" y="996" textLength="12.2" clip-path="url(#terminal-1441838126-line-40)">│</text><text class="terminal-1441838126-r2" x="1220" y="996" textLength="12.2" clip-path="url(#terminal-1441838126-line-40)">
+</text><text class="terminal-1441838126-r6" x="0" y="1020.4" textLength="12.2" clip-path="url(#terminal-1441838126-line-41)">│</text><text class="terminal-1441838126-r3" x="24.4" y="1020.4" textLength="183" clip-path="url(#terminal-1441838126-line-41)">Sources&#160;opened:</text><text class="terminal-1441838126-r6" x="1207.8" y="1020.4" textLength="12.2" clip-path="url(#terminal-1441838126-line-41)">│</text><text class="terminal-1441838126-r2" x="1220" y="1020.4" textLength="12.2" clip-path="url(#terminal-1441838126-line-41)">
+</text><text class="terminal-1441838126-r6" x="0" y="1044.8" textLength="12.2" clip-path="url(#terminal-1441838126-line-42)">│</text><text class="terminal-1441838126-r4" x="24.4" y="1044.8" textLength="439.2" clip-path="url(#terminal-1441838126-line-42)">[1]&#160;4&#160;Ways&#160;to&#160;Care&#160;for&#160;a&#160;Basil&#160;Plant</text><text class="terminal-1441838126-r6" x="1207.8" y="1044.8" textLength="12.2" clip-path="url(#terminal-1441838126-line-42)">│</text><text class="terminal-1441838126-r2" x="1220" y="1044.8" textLength="12.2" clip-path="url(#terminal-1441838126-line-42)">
+</text><text class="terminal-1441838126-r6" x="0" y="1069.2" textLength="12.2" clip-path="url(#terminal-1441838126-line-43)">│</text><text class="terminal-1441838126-r4" x="24.4" y="1069.2" textLength="610" clip-path="url(#terminal-1441838126-line-43)">&#160;&#160;&#160;&#160;https://www.wikihow.com/Care-for-a-Basil-Plant</text><text class="terminal-1441838126-r6" x="1207.8" y="1069.2" textLength="12.2" clip-path="url(#terminal-1441838126-line-43)">│</text><text class="terminal-1441838126-r2" x="1220" y="1069.2" textLength="12.2" clip-path="url(#terminal-1441838126-line-43)">
+</text><text class="terminal-1441838126-r6" x="0" y="1093.6" textLength="1220" clip-path="url(#terminal-1441838126-line-44)">└──────────────────────────────────────────────────────────────────────────────────────────────────┘</text><text class="terminal-1441838126-r2" x="1220" y="1093.6" textLength="12.2" clip-path="url(#terminal-1441838126-line-44)">
+</text><text class="terminal-1441838126-r4" x="0" y="1118" textLength="414.8" clip-path="url(#terminal-1441838126-line-45)">13&#160;rounds,&#160;1&#160;page&#160;read,&#160;22&#160;seconds</text><text class="terminal-1441838126-r2" x="1220" y="1118" textLength="12.2" clip-path="url(#terminal-1441838126-line-45)">
+</text>
+    </g>
+    </g>
+</svg>
