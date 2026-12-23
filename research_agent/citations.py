@@ -3,7 +3,7 @@
 Three checks, all done by ordinary code:
 1. Every sentence that states something names a source.
 2. Every source number belongs to a page that was really opened.
-3. The numbers and at least half of the main words appear together in one
+3. The numbers and at least 60% of the main words appear together in one
    passage of that page.
 
 The third is a rough word match. It catches many wrong citations, but it cannot
@@ -17,7 +17,7 @@ UNCONFIRMED = re.compile(r"^not confirmed\b[:\s-]*", re.IGNORECASE)
 CITE = re.compile(r"\[(\d+)\]")
 PASSAGE = 700  # characters, about one long paragraph
 STEP = 200
-WORD_MATCH = 0.5  # share of main words that must be found, counting all cited pages
+WORD_MATCH = 0.6  # share of main words that must be found, counting all cited pages
 WORD_MATCH_EACH = 0.25  # and on each cited page alone
 
 COMMON = set(

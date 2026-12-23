@@ -111,9 +111,18 @@ def format_reminder(tool: str) -> str:
     )
 
 
+def source_numbers(run) -> str:
+    return ", ".join(f"[{s.number}]" for s in run.sources)
+
+
 def look_elsewhere(run, tool: str) -> str:
     """Told to the model when it repeats itself, with a concrete way forward."""
     text = f"YOU ALREADY DID EXACTLY THAT, so it was not run again. Look elsewhere: do not use {tool} now."
+    if not run.missing():
+        return (
+            f"{text} You have opened enough pages, so the best place to look is there: write your "
+            f"answer from sources {source_numbers(run)} now, starting with FINAL_ANSWER:"
+        )
     unopened = [label for label in run.leads if label not in run.used_leads]
     if unopened:
         return f'{text} Open a new page instead, for example:\nTOOL: read_full_page\nARGS: {{"url": "{unopened[0]}"}}'
@@ -121,7 +130,9 @@ def look_elsewhere(run, tool: str) -> str:
 
 
 def time_to_write(run, rounds_left: int) -> bool:
-    return not run.missing() and (rounds_left <= 5 or len(run.sources) >= 3)
+    return not run.missing() and (
+        rounds_left <= 5 or len(run.sources) >= 3 or run.good_calls >= 6
+    )
 
 
 def next_step(run, rounds_left: int, have_leads: bool) -> str:
@@ -134,11 +145,15 @@ def next_step(run, rounds_left: int, have_leads: bool) -> str:
             f"NEXT: You cannot answer yet, you still need {run.missing()}. "
             f"Open another result or search from a different angle. {TOOL_CALL}"
         )
-    cite = "End every sentence with the source it came from. The only valid sources are " + (
-        ", ".join(f"[{s.number}]" for s in run.sources) + "."
+    cite = (
+        "End every sentence with the source it came from. "
+        f"The only valid sources are {source_numbers(run)}."
     )
     if time_to_write(run, rounds_left):
-        return f"NEXT: You have enough. Write FINAL_ANSWER now. {cite}"
+        return (
+            f"NEXT: You have enough, so do not use any more tools. Reply with FINAL_ANSWER: and "
+            f"your sentences. {cite}"
+        )
     return (
         f"NEXT: If the opened sources answer the question, write FINAL_ANSWER now. {cite} "
         f"If something is missing, search or read more. {TOOL_CALL}"

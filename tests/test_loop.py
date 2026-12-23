@@ -54,6 +54,14 @@ def test_repeated_search_does_not_count_and_is_sent_elsewhere(go):
     assert model.temperatures[:4] == [0.1, 0.1, pytest.approx(0.3), 0.1]  # more varied when stuck
 
 
+def test_a_repeat_after_enough_pages_is_told_to_answer(go):
+    run, model, _, _ = go(*READY, search("basil care"), GOOD)
+    told = model.shown[5][1]["content"]
+    assert outcomes(run)[4] == "repeat"
+    assert "Look elsewhere" in told and "write your answer from sources [1], [2]" in told
+    assert run.status == "answered"
+
+
 def test_failed_calls_do_not_count(go):
     run, _, _, _ = go(search("nothing here"), search("basil"), read("R3"), read("R1"), GOOD, rounds=6)
     assert outcomes(run)[:4] == ["failed", "ok", "failed", "ok"]

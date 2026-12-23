@@ -294,8 +294,8 @@ def _quality(check: Check) -> tuple[int, int]:
 
 
 def _what_to_fix(check: Check, run: Run) -> str:
-    numbers = ", ".join(f"[{s.number}]" for s in run.sources)
-    lines = [f"YOUR LAST ANSWER FAILED THE CHECK. You can only cite {numbers}. Problems:"]
+    allowed = prompts.source_numbers(run)
+    lines = [f"YOUR LAST ANSWER FAILED THE CHECK. You can only cite {allowed}. Problems:"]
     lines += [f'- "{s.text}" -> {s.problem}' for s in check.failed]
     if check.passed:
         lines += ["These sentences were fine, keep them:"] + [f"- {s.text}" for s in check.passed]
