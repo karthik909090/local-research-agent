@@ -7,7 +7,7 @@ from dataclasses import dataclass, field
 from datetime import datetime
 
 from . import config, prompts
-from .citations import CITE, DISAGREE, Check, check_answer
+from .citations import CITE, Check, check_answer, closest
 from .extract import looks_like_instructions
 from .llm import ModelProblem
 from .parsing import parse
@@ -80,7 +80,9 @@ class Agent:
         try:
             self._loop(run)
         except ModelProblem as exc:
-            run.status, run.problem = "stopped", str(exc)
+            run.problem = str(exc)
+            if not run.answer:
+                run.status = "stopped"
         run.seconds = round(time.monotonic() - clock, 1)
         self.display.finish(run)
         return run
@@ -117,7 +119,7 @@ class Agent:
                 self._record_check(run, reply, check)
                 if check.ok:
                     self._accept(run, check, "answered")
-                    return self._compare(run)
+                    return self._compare(run, check)
                 if drafts >= config.MAX_DRAFTS:
                     break
                 feedback = _what_to_fix(check, run)
@@ -126,7 +128,7 @@ class Agent:
             stuck = stuck + 1 if wasted else 0
         if best is not None:
             self._accept(run, best, "partly confirmed")
-            self._compare(run)
+            self._compare(run, best)
 
     # ---------- tools ----------
 
@@ -210,35 +212,56 @@ class Agent:
         run.unconfirmed = check.unconfirmed + [
             f"{CITE.sub('', s.text).replace(' .', '.').strip()} ({s.problem})" for s in check.failed
         ]
-        if any(s.cites for s in check.passed):
-            run.answer = "\n\n".join(" ".join(line) for line in lines.values())
+        confirmed = any(s.cites for s in check.passed)
+        run.answer = "\n\n".join(" ".join(line) for line in lines.values()) if confirmed else ""
         run.status = status
 
-    def _compare(self, run: Run) -> None:
-        """Spend one more round asking whether the pages contradict each other."""
-        already_said = "sources disagree" in run.answer.lower()
-        if not run.answer or already_said or len(run.sources) < 2 or run.rounds >= run.max_rounds:
+    def _compare(self, run: Run, check: Check) -> None:
+        """Use one more round to look for pages that contradict the finished answer.
+
+        Each sentence is held against the nearest passage of every opened page,
+        with one short question to the model each time.
+        """
+        if not run.answer or run.rounds >= run.max_rounds:
             return
         run.rounds += 1
-        messages = [
-            {"role": "system", "content": prompts.COMPARE.format(fence=run.fence)},
-            {"role": "user", "content": prompts.compare_message(run)},
-        ]
+        disagreements, compared = [], 0
         with self.display.thinking(run.rounds, run):
-            reply = self.model.chat(messages)
-        found = [
-            s for s in check_answer(reply, {s.number: s.text for s in run.sources}).sentences
-            if DISAGREE.match(s.text)
-        ]
-        if not found:
-            clear = reply.strip(" .*\n").upper().startswith("NONE")
-            note = "no disagreement reported" if clear else "no clear reply about disagreements"
-        elif found[0].problem:
-            note = f"reported a disagreement, left out because {found[0].problem}"
-        else:
-            note = "the sources disagree, added to the answer"
-            run.answer += f"\n\n{found[0].text}"
-        self._record(run, reply, "compared", note=note)
+            for sentence in [s for s in check.passed if s.cites]:
+                for source in run.sources:
+                    passage, line, nearness = closest(source.text, sentence.text)
+                    if nearness < 0.4:
+                        continue  # this page is about something else
+                    compared += 1
+                    if not self._contradicts(sentence.text, passage):
+                        continue
+                    if source.number in sentence.cites:
+                        sentence.problem = f"source [{source.number}] seems to say the opposite"
+                        break
+                    marks = "".join(f"[{n}]" for n in sentence.cites)
+                    claim = CITE.sub("", sentence.text).replace(" .", ".").strip()
+                    disagreements.append(
+                        f'Sources disagree: "{claim}" {marks}, but [{source.number}] may say '
+                        f'otherwise: "{line[:300]}"'
+                    )
+        removed = len([s for s in check.failed if "seems to say the opposite" in s.problem])
+        if removed:
+            self._accept(run, check, "partly confirmed")
+        if disagreements and run.answer:
+            run.answer += "\n\n" + "\n\n".join(disagreements)
+        note = f"possible disagreements: {len(disagreements)} (in {compared} comparisons)"
+        if removed:
+            note += f", sentences set aside: {removed}"
+        self._record(run, "", "compared", note=note, disagreements=disagreements)
+
+    def _contradicts(self, sentence: str, passage: str) -> bool:
+        claim = CITE.sub("", sentence).replace(" .", ".").strip()
+        ask = prompts.COMPARE_ASK.format(passage=" ".join(passage.split()), claim=claim)
+        reply = self.model.chat(
+            [{"role": "system", "content": prompts.COMPARE}, {"role": "user", "content": ask}],
+            temperature=0.0,
+        )
+        return reply.strip(" *.\n").upper().startswith("CONTRADICT")
 
     # ---------- the log ----------
 

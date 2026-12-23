@@ -21,7 +21,6 @@ def problem(text):
     "**Basil** needs direct sunlight (Source 1).",
     "Basil needs sunlight [1, 2].",
     "Mint spreads through 1500 gardens [2].",
-    "Sources disagree: basil needs 6 hours of sunlight [1], or 4 hours [2].",
 ])
 def test_good_sentences_pass(text):
     assert check_answer(text, PAGES).ok
@@ -33,8 +32,6 @@ def test_good_sentences_pass(text):
     ("Basil needs sunlight [1][3].", "[3] was not opened"),
     ("Basil needs 12 hours of sunlight [1].", "number 12"),
     ("Parrots enjoy listening to classical music [1].", "wording"),
-    ("Sources disagree: basil needs 6 hours of sunlight [1].", "two sources"),
-    ("Sources disagree: basil needs 4 hours of sunlight [1], or 6 hours [2].", "number 4"),
 ])
 def test_bad_sentences_fail(text, reason):
     assert reason in problem(text)

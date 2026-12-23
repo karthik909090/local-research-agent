@@ -1,9 +1,16 @@
 """The rules of the loop."""
 
-import pytest
-from conftest import BASIL, HERBS, PAGES, READY, read, search
+import io
 
+import pytest
+from conftest import BASIL, HERBS, PAGES, READY, FakeModel, FakeWeb, fake_engine, read, search
+from rich.console import Console
+
+from research_agent.agent import Agent, Run
+from research_agent.cache import Cache
+from research_agent.display import Display
 from research_agent.llm import ModelProblem
+from research_agent.tools import Tools
 
 GOOD = "FINAL_ANSWER: Water the soil when the top feels dry [1]. Use a pot with drainage holes [2]."
 
@@ -13,7 +20,7 @@ def outcomes(run):
 
 
 def test_a_full_run_is_answered_and_checked(go):
-    run, _, _, screen = go(*READY, GOOD, "NONE")
+    run, _, _, screen = go(*READY, GOOD, "SUPPORTS")
     assert run.status == "answered"
     assert run.good_calls == 4 and run.rounds == 6
     assert outcomes(run)[-1] == "compared"
@@ -106,17 +113,45 @@ def test_nothing_confirmed_gives_no_answer(go):
     assert "Nothing in the answer could be confirmed" in screen
 
 
-def test_sources_that_disagree_are_mentioned(go):
-    clash = "Sources disagree: one says six hours of sunlight [1], another says eight hours of sunlight [2]."
-    run, _, _, _ = go(*READY, GOOD, clash)
-    assert run.answer.endswith(clash)
+class Comparer:
+    """Finds a contradiction only when both the claim and the page match."""
+
+    def __init__(self, model, claim, page):
+        self.model, self.claim, self.page = model, claim, page
+
+    def chat(self, messages, temperature=0.1):
+        text = messages[1]["content"]
+        if not text.startswith("TEXT:"):
+            return self.model.chat(messages, temperature)
+        page, claim = text.split("CLAIM: ")
+        return "CONTRADICTS" if self.claim in claim and self.page in page else "SUPPORTS"
 
 
-def test_an_invented_disagreement_is_left_out(go):
-    clash = "Sources disagree: one says 3 hours of sunlight [1], another says 11 hours of sunlight [2]."
-    run, _, _, screen = go(*READY, GOOD, clash)
-    assert "disagree" not in run.answer and run.status == "answered"
-    assert "left out because" in screen
+def compare(claim, page, answer):
+    model = Comparer(FakeModel(*READY, answer), claim, page)
+    tools = Tools(FakeWeb(), fake_engine, Cache(None))
+    return Agent(model, tools, Display(quiet=True, console=Console(file=io.StringIO()))).run(Run("Basil?", "fake"))
+
+
+def test_sources_that_disagree_are_mentioned():
+    answer = "FINAL_ANSWER: Basil needs six hours of sunlight each day [1]."
+    run = compare("six hours", "eight hours of sunlight", answer)
+    assert run.status == "answered"
+    assert 'Sources disagree: "Basil needs six hours' in run.answer
+    assert '[2] may say otherwise: "Basil grows best with eight hours of sunlight."' in run.answer
+
+
+def test_a_sentence_its_own_source_contradicts_is_set_aside():
+    answer = "FINAL_ANSWER: Basil needs six hours of sunlight each day [1]. Use a pot with drainage holes [2]."
+    run = compare("six hours", "six hours of sunlight", answer)
+    assert run.status == "partly confirmed"
+    assert run.answer == "Use a pot with drainage holes [2]."
+    assert "[1] seems to say the opposite" in run.unconfirmed[0]
+
+
+def test_an_answer_that_is_contradicted_everywhere_is_withdrawn():
+    run = compare("six hours", "sunlight", "FINAL_ANSWER: Basil needs six hours of sunlight each day [1].")
+    assert run.answer == "" and run.status == "partly confirmed"
 
 
 def test_the_comparison_never_goes_past_the_round_limit(go):

@@ -14,7 +14,6 @@ import re
 from dataclasses import dataclass, field
 
 UNCONFIRMED = re.compile(r"^not confirmed\b[:\s-]*", re.IGNORECASE)
-DISAGREE = re.compile(r"^sources disagree\b", re.IGNORECASE)
 CITE = re.compile(r"\[(\d+)\]")
 PASSAGE = 700  # characters, about one long paragraph
 STEP = 200
@@ -26,8 +25,7 @@ COMMON = set(
     "cannot could does doing down during each either enough even every from have having here into "
     "itself just keep like make many more most much must need only other over same should some such "
     "than that their them then there these they this those through under until very well were what "
-    "when where which while will with within without would your yours source sources disagree says "
-    "according".split()
+    "when where which while will with within without would your yours source sources says according".split()
 )
 NUMBER_WORDS = {
     word: str(number)
@@ -90,17 +88,9 @@ def _problem(sentence: str, cites: list[int], pages: dict[int, str]) -> str:
     unknown = [n for n in cites if n not in pages]
     if unknown:
         return f"source {_list(unknown)} was not opened in this run"
-    if DISAGREE.match(sentence):
-        if len(cites) < 2:
-            return "a disagreement needs two sources"
-        # Check each side against its own source, not against both together.
-        claims = re.findall(r"([^\[\]]+)((?:\[\d+\]\s*)+)", DISAGREE.sub("", sentence))
-        problems = (_problem(text + marks, _cites(marks), pages) for text, marks in claims)
-        return next((p for p in problems if p), "")
-
     bare = CITE.sub("", sentence)
     numbers, words = _numbers(bare, words=False), _main_words(bare)
-    best = {n: _best_passage(pages[n], numbers, words) for n in cites}
+    best = {n: _best_passage(pages[n], numbers, words, PASSAGE)[1:] for n in cites}
     missing = sorted(numbers - set().union(*(b[0] for b in best.values())))
     if missing:
         return f"the number {', '.join(missing)} is not in source {_list(cites)}"
@@ -113,15 +103,25 @@ def _problem(sentence: str, cites: list[int], pages: dict[int, str]) -> str:
     return ""
 
 
-def _best_passage(page: str, numbers: set[str], words: set[str]) -> tuple[set[str], set[str]]:
-    """The numbers and words found together in the best-matching stretch of the page."""
-    best = (set(), set())
-    for start in range(0, max(len(page) - PASSAGE + STEP, 1), STEP):
-        passage = page[start : start + PASSAGE]
-        found = (numbers & _numbers(passage), words & _main_words(passage))
-        if (len(found[0]), len(found[1])) > (len(best[0]), len(best[1])):
+def _best_passage(page: str, numbers: set[str], words: set[str], size: int):
+    """The best-matching stretch of a page, with the numbers and words found in it."""
+    best = (page[:size], set(), set())
+    for start in range(0, max(len(page) - size + STEP, 1), STEP):
+        text = page[start : start + size]
+        found = (text, numbers & _numbers(text), words & _main_words(text))
+        if (len(found[1]), len(found[2])) > (len(best[1]), len(best[2])):
             best = found
     return best
+
+
+def closest(page: str, sentence: str, size: int = 900) -> tuple[str, str, float]:
+    """The passage and the single line of a page nearest to a sentence, and how near it is."""
+    bare = CITE.sub("", sentence)
+    numbers, words = _numbers(bare, words=False), _main_words(bare)
+    passage, _, found = _best_passage(page, numbers, words, size)
+    lines = [part for _, part in split_sentences(passage)] or [passage]
+    line = max(lines, key=lambda part: len(words & _main_words(part)))
+    return passage, line, len(found) / max(len(words), 1)
 
 
 def _list(numbers) -> str:

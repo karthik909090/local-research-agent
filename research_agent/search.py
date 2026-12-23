@@ -1,10 +1,19 @@
 """Free web search with no key, using the ddgs library."""
 
 import time
+from urllib.parse import parse_qsl, urlsplit
 
 from ddgs import DDGS
 
 ENGINES = ("duckduckgo", "yahoo")  # tried in this order
+AD_MARKS = {"gclid", "msclkid", "hvadid", "adgrpid", "gad_source", "ad_id"}  # found in paid links
+
+
+def usable(url: str) -> bool:
+    """A normal web link that is not an advert."""
+    if not url.startswith(("http://", "https://")) or "/aclick?" in url or "/aclk?" in url:
+        return False
+    return not AD_MARKS & {key.lower() for key, _ in parse_qsl(urlsplit(url).query)}
 
 
 class SearchEngine:
@@ -41,5 +50,5 @@ class SearchEngine:
         return [
             {"title": r.get("title", ""), "url": r.get("href", ""), "snippet": r.get("body", "")}
             for r in found
-            if str(r.get("href", "")).startswith(("http://", "https://"))
+            if usable(str(r.get("href", "")))
         ]

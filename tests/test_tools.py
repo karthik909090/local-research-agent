@@ -117,6 +117,16 @@ def test_a_failing_engine_is_rested(engines):
     assert engines == ["duckduckgo", "yahoo", "yahoo", "yahoo"]
 
 
+@pytest.mark.parametrize("url, good", [
+    ("https://plants.example/basil?page=2", True),
+    ("https://shop.example/s?hvadid=123&tag=x", False),
+    ("https://www.bing.com/aclick?ld=1", False),
+    ("/go/v1/abc", False),
+])
+def test_adverts_are_left_out(url, good):
+    assert search.usable(url) is good
+
+
 def test_a_redirected_page_is_recorded_where_it_ended():
     class Moved(FakeWeb):
         def get(self, url, params=None, kinds=()):
